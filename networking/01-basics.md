@@ -25,3 +25,5 @@ DNS translates a name into an IP address. When I type google.com, my computer se
 
 ## Caching
 Caching is like a memory box. The computer saves recent DNS answers so it doesn't have to ask again, which makes browsing faster. Saved answers expire after a set time (TTL) because IP addresses can change.
+
+TTL (Time To Live) is how long a computer may keep a saved DNS answer. When it reaches 0, the saved copy expires, and the next visit triggers a new DNS query
