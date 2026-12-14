@@ -18,3 +18,14 @@ An encrypted tunnel across a public network. Anyone watching in the middle can't
 
 ## Blue team angle
 Full tunnel gives defenders more visibility. Split tunnel gives less, because the company only sees the company-bound traffic. VPN logins from unusual countries or at odd hours are a classic alert.
+
+
+## CDN (Content Delivery Network)
+A network of servers around the world that keep copies of a website's content (images, videos, page files). Users get the content from a server close to them. It makes pages load faster and reduces the load on the main server. It works like DNS caching: a saved copy kept closer, so the original isn't needed every time.
+
+## QoS (Quality of Service)
+Gives important, time-sensitive traffic, like voice and video calls, priority over less urgent traffic, like downloads, when the network is busy.
+
+## Memory story
+- CDN: branches of the shop in every town
+- QoS: the ambulance gets through traffic first
