@@ -25,3 +25,5 @@ This is different from DNS (Domain Name System) TTL, which is how long a saved D
 
 ## Blue team angle
 Source and destination IP addresses are the first things to read in a log or a Wireshark capture. A packet with an odd TTL can hint at where it really came from.
+
+ICMP (Internet Control Message Protocol) carries status and error messages for IP. It doesn't carry user data like web pages or email. Ping sends an echo request, and a live device sends back an echo reply. Traceroute uses ICMP and TTL (Time To Live) to show each router on the path.
